@@ -1,6 +1,6 @@
 <?php
-$token   = "8774822300:AAGtFNdzJJBOZDzu1gwxasQWU7EFBpHHsX4";
-$chat_id = "7655000874";
+$token   = "8886070617:AAEZPuX-WWE4taWOMtQEXW7wqywOYpoGCcA";
+$chat_id = "-542104318";
 
 // ============================================================
 // Auto-registro del webhook de Telegram (una sola vez)
